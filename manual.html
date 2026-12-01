@@ -969,6 +969,10 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
 
       <!-- ② 쿠팡 -->
       <div id="mkt-cp" class="mkt-panel">
+        <div class="callout warn" style="margin-bottom:14px;">
+          <div class="callout-title">⚠️ 쿠팡 하루 등록 한도를 넘기면</div>
+          그날 등록할 수 있는 수량을 넘은 상품은 오류가 아니라 안내 메시지가 떠요(2026.11 확인). 고쳐야 할 오류가 아니니 다음날 다시 올리면 돼요.
+        </div>
         <div class="subsection">
           <div class="subsection-title">① API 발급 — 처음 한 번만</div>
           <div class="card">
@@ -1787,6 +1791,14 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
                 · <strong>원산지 미기재 또는 허위 기재</strong>: 5점<br>
                 <span style="color:var(--ink2);">발송예정일은 최대 14영업일로 설정하세요. 중국 소싱 위주로 운영 권장.</span>
               </div>
+            </div>
+            <div class="callout warn" style="margin-top:12px;">
+              <div class="callout-title">⚠️ 하루 등록 한도를 넘기면</div>
+              하루에 올릴 수 있는 수량을 넘은 상품은 오류가 아니라 안내 메시지가 떠요(2026.11 확인). 다음날 다시 올리면 돼요.
+            </div>
+            <div class="callout info" style="margin-top:12px;">
+              <div class="callout-title">📌 필수 옵션 그룹이 빠지면 업로드 전에 걸러줘요</div>
+              토스쇼핑이 요구하는 필수 옵션 그룹이 빠진 상품은 마켓에 올리기 전에 미리 검사해서 사유와 함께 알려줘요(2026.11 확인). 사유를 보고 옵션을 채운 다음 다시 올리세요.
             </div>
           </div>
         </div>
@@ -3403,6 +3415,7 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
           <li><span class="upd-date">2026.11 확인</span>판매 상태를 한꺼번에 바꿀 때 예전에 있던 <strong>품절</strong>은 없어지고 판매중지·삭제만 남았어요. 스마트스토어는 판매중지로 처리돼요.</li>
           <li><span class="upd-date">2026.11 확인</span><strong>마켓 업로드</strong>를 누르면 저장해 둔 업로드 마켓 요약이 먼저 나와요. 마켓을 바꾸려면 <strong>업로드 마켓 수정</strong>을 눌러요.<a class="upd-link" href="#upd-bulk-upload">업데이트 내용 보기 →</a></li>
           <li><span class="upd-date">2026.11 확인</span>그룹뷰의 그룹 카드에서 <strong>그룹 삭제</strong>를 할 수 있어요.<a class="upd-link" href="#upd-group-delete">업데이트 내용 보기 →</a></li>
+          <li><span class="upd-date">2026.11 확인</span>상품을 고르고 <strong>마켓 업로드</strong>를 누르기 전에 쿠팡·토스쇼핑 필수 옵션이 빠졌는지 미리 검사하는 버튼이 생겼어요. 빠진 게 있으면 올리기 전에 알려줘요.</li>
         </ul>
       </div>
 
@@ -3589,6 +3602,8 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
           <li><span class="upd-date">2026.11 확인</span>남는 돈이 0원보다 적은(역마진) 상품을 올리려 하면 <strong>"역마진으로 보입니다"</strong> 창이 떠서 한 번 더 물어봐요.<a class="upd-link" href="#upd-negative">업데이트 내용 보기 →</a></li>
           <li><span class="upd-date">2026.11 확인</span>상세 설명에 <strong>AI 상세페이지 만들기</strong>, <strong>상세설명 텍스트 수정</strong> 버튼이 생겼어요.<a class="upd-link" href="#upd-detail-editor">업데이트 내용 보기 →</a></li>
           <li><span class="upd-date">2026.11 확인</span>스마트스토어 <strong>단위가격</strong>(100g당 얼마 같은 표시)이 빠지면 업로드 경고에서 바로 그 입력칸으로 데려가 줘요. 엑셀로 상품을 넣을 때 단위가격도 같이 넣을 수 있어요.</li>
+          <li><span class="upd-date">2026.11 확인</span>마켓에서 <strong>삭제한 리스팅도 다시 등록</strong>할 수 있게 됐어요. 옵션 구조가 바뀌었으면 발행 상태가 처음부터 다시 기록돼요.</li>
+          <li><span class="upd-date">2026.11 확인</span>수집할 때 재고 수량이 999개보다 커도, <strong>편집 중인 상품에서는 999개로 맞춰져요.</strong></li>
         </ul>
       </div>
 
@@ -3731,6 +3746,10 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
           <div class="callout info" style="margin-top:10px;">
             <div class="callout-title">📌 추가 — 마켓 카드에서 심사상태 확인 + 판매상태 변경이 가능해졌어요</div>
             이미 업로드한 상품이면, 마켓별 카드에서 <strong>심사상태</strong>(심사중/심사완료/심사반려)를 바로 확인하고 <strong>판매상태</strong>(판매중/판매중지/삭제)도 여기서 직접 바꿀 수 있어요. 품절은 판매중지로 처리돼요.
+          </div>
+          <div class="callout info" style="margin-top:10px;">
+            <div class="callout-title">📌 추가 — 마켓에서 삭제한 상품도 같은 카드에서 다시 올릴 수 있어요</div>
+            예전에는 마켓에서 삭제한 리스팅은 되살릴 수 없었는데, 지금은 같은 마켓 카드에서 다시 등록할 수 있어요. 그 사이 옵션 구조가 바뀌었으면 발행 상태(심사·판매상태)가 새 상품처럼 처음부터 다시 기록돼요.
           </div>
           <div class="badge-row" style="margin-top:10px;">
             <span class="badge green">쿠팡</span>
@@ -3878,6 +3897,10 @@ mark{background:#fef08a;color:var(--ink);border-radius:3px;padding:0 2px;}
                 <td>빨강-M: 10개, 파랑-L: 5개처럼 옵션별로 다르게</td>
               </tr>
             </table>
+          </div>
+          <div class="callout info" style="margin-top:10px;">
+            <div class="callout-title">📌 추가 — 재고 수량은 999개까지만 들어가요</div>
+            소싱처 원본 재고가 999개보다 많아도, 편집 중인 상품에서는 옵션 재고가 <strong>999개로 자동 맞춰져요</strong>. 실제로 999개 넘게 파는 게 아니라면 신경 쓰지 않아도 돼요.
           </div>
         </div>
 
